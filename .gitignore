@@ -1,0 +1,30 @@
+# AMD/Xilinx generated outputs
+*.jou
+*.log
+*.str
+*.wdb
+*.xpr
+*.hw
+*.runs/
+*.cache/
+*.sim/
+*.srcs/
+*.gen/
+*.ip_user_files/
+
+# Firmware/build artifacts
+*.bit
+*.bin
+*.elf
+*.map
+*.obj
+*.o
+*.d
+*.bak
+BOOT.BIN
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vivado Workflow Quickref"
+  short_description: "Vivado/Vitis Zynq build and boot workflow"
+  default_prompt: "Use $vivado-workflow-quickref to diagnose and rebuild a Zynq Vivado/Vitis boot flow."
+policy:
+  allow_implicit_invocation: true
